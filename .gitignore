@@ -1,0 +1,15 @@
+# Entorno Virtual (Crucial)
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secretos (No queremos que nadie use tu OpenAI Key)
+.env
+
+# Configuración de IDEs
+.vscode/
+.idea/
+
+# Datos del Nitpicker
+*.log
+.python-version
